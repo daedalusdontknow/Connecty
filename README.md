@@ -1,22 +1,7 @@
----
 
-<h1 align="center">Connecty Discord Bot</h1>
+# Connecty Discord Bot
 
-<p align="center">
- <b>A versatile Discord Bot built with <a href="https://github.com/DV8FromTheWorld/JDA">JDA (Java Discord API)</a> by <a href="https://github.com/daedalusdontknow/">daedalusdontknow (PhilippG)</a>.</b> <br> The bot was crafted with love, so treat it kindly! 😊
-</p>
-
----
-
-<h2 align="center">About Connecty</h2>
-
-<p align="center">Connecty is a public Chat bot. This means, you can connect many different server chats
-
-<p align="center">
-<a href="https://discord.com/oauth2/authorize?client_id=1187489773431029860"><b>Invite Connecty to your Server</b></a>
-</p>
-
----
+Connecty is a public Chat bot. This means, you can connect many different server chats built with <a href="https://github.com/DV8FromTheWorld/JDA">JDA (Java Discord API).
 
 ## Setup Instructions
 
@@ -35,8 +20,6 @@
 
 - Once the token is added, compile or build the bot with the main class `Bot.java`.
 
----
-
 ## Contributing
 
 Contributions are welcome! If you’re a developer and would like to add new features or improve existing ones:
@@ -46,13 +29,9 @@ Contributions are welcome! If you’re a developer and would like to add new fea
 
 Please ensure to include proper documentation for any new features.
 
----
-
 ## Reporting Bugs 
 
 If you find a bug that isn’t listed here, please open an issue on the GitHub repository with a detailed description of the problem, steps to reproduce it, and any relevant logs or error messages.
- 
----
 
 <details>
 	<summary>Preview Screenshots</summary>
@@ -63,9 +42,3 @@ If you find a bug that isn’t listed here, please open an issue on the GitHub r
   <img alt="logo" src="https://github.com/user-attachments/assets/e2ea5e0e-3106-401d-bccc-211e35d5e5a9" width="512px"><br/>
 
 </details>
-
----
-
-<h4 align="center">Made with ❤️ by <a href="https://github.com/daedalusdontknow/">daedalusdontknow (PhilippG)</a>. <br> Please credit the creator when using this code, and stay tuned for future updates!</h4>
-
---- 
